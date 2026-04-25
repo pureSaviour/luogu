@@ -10,7 +10,7 @@ add_executable(Alg src/main.cpp
         include/StringFunc.h
 )
 
-add_executable(Mian src/mian.cpp
+add_executable(Main src/main.cpp
         include/CalTime.h
         include/Math.h)
 
@@ -18,6 +18,6 @@ target_include_directories(Alg PUBLIC
         include
 )
 
-target_include_directories(Mian PUBLIC
+target_include_directories(Main PUBLIC
         include
 )
